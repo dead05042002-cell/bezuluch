@@ -35,9 +35,6 @@
 <img width="749" height="693" alt="image" src="https://github.com/user-attachments/assets/8bbe8ef5-953c-471f-b347-91e98ce87665" />
 
 <img width="1105" height="623" alt="image" src="https://github.com/user-attachments/assets/c6d6cd42-d476-4628-9f47-e485f532d6d1" />
-
-<img width="391" height="198" alt="image" src="https://github.com/user-attachments/assets/d7a0e630-57da-490b-99db-d39d68fe1489" />
-
-<img width="380" height="259" alt="image" src="https://github.com/user-attachments/assets/1df9fbf9-6d83-4466-92dd-b7b0a943339f" />
-
-<img width="612" height="419" alt="image" src="https://github.com/user-attachments/assets/e7ff1872-851f-481b-be91-c1204a8be449" />
+| Контекстное меню | Панель обложек | Палитра |
+|---|---|---|
+| ![Контекстное меню](https://github.com/user-attachments/assets/d7a0e630-57da-490b-99db-d39d68fe1489) | ![Панель обложек](https://github.com/user-attachments/assets/1df9fbf9-6d83-4466-92dd-b7b0a943339f) | ![Палитра](https://github.com/user-attachments/assets/e7ff1872-851f-481b-be91-c1204a8be449) |
