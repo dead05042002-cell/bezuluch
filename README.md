@@ -30,11 +30,10 @@
 
 - ## Скриншоты
 
-<img width="2559" height="1439" alt="image" src="https://github.com/user-attachments/assets/6f4267a2-8aa4-44a9-884c-5e8b10a7bc67" />
+| Библиотека игр | Карточка игры | Рулетка |
+|---|---|---|
+| ![Библиотека игр](https://github.com/user-attachments/assets/6f4267a2-8aa4-44a9-884c-5e8b10a7bc67)<br>Главный экран | ![Карточка игры](https://github.com/user-attachments/assets/8bbe8ef5-953c-471f-b347-91e98ce87665)<br>Открытая игра: обложка, данные из Steam, жанры, описание и кнопка запуска | ![Рулетка](https://github.com/user-attachments/assets/c6d6cd42-d476-4628-9f47-e485f532d6d1)<br>Случайный выбор игры из библиотеки (не уверен как она работает, если поможете, буду благодарен!!! |
 
-<img width="749" height="693" alt="image" src="https://github.com/user-attachments/assets/8bbe8ef5-953c-471f-b347-91e98ce87665" />
-
-<img width="1105" height="623" alt="image" src="https://github.com/user-attachments/assets/c6d6cd42-d476-4628-9f47-e485f532d6d1" />
 
 | Кнопки функций | Контекстное меню | Палитра |
 |---|---|---|
